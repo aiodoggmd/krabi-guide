@@ -740,13 +740,13 @@ input,select{font:inherit;color:inherit}
 .brand__date{font-size:11.5px;color:#8FB6B4;letter-spacing:.02em}
 .topbar__actions{display:flex;gap:6px;flex:0 0 auto}
 .iconbtn{
-  position:relative;width:38px;height:38px;border-radius:50%;
+  position:relative;width:44px;height:44px;border-radius:50%;
   display:grid;place-items:center;
   background:rgba(255,255,255,.11);color:#EAF3F1;
   transition:background .15s ease, transform .1s ease;
 }
 .iconbtn:active{transform:scale(.93);background:rgba(255,255,255,.22)}
-.iconbtn svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.iconbtn svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
 .iconbtn.is-on{background:var(--coral);color:#fff}
 .badge{
   position:absolute;top:-3px;right:-3px;min-width:17px;height:17px;padding:0 4px;
@@ -765,7 +765,7 @@ input,select{font:inherit;color:inherit}
 /* ---------- Bottom nav ---------- */
 .tabbar{
   flex:0 0 auto;
-  display:grid;grid-template-columns:repeat(5,1fr);
+  display:grid;grid-template-columns:repeat(6,1fr);
   background:var(--paper);
   border-top:1px solid var(--line);
   padding-bottom:env(safe-area-inset-bottom);
@@ -776,10 +776,17 @@ input,select{font:inherit;color:inherit}
   height:var(--nav-h);
   display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;
   color:var(--ink-3);
-  font-size:10.5px;font-weight:600;letter-spacing:.01em;
+  font-size:9.5px;font-weight:600;letter-spacing:-.01em;
   transition:color .15s ease;
+  padding:0 2px;
 }
-.tab svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.tab svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.tab__badge{
+  position:absolute;top:6px;right:calc(50% - 20px);
+  min-width:15px;height:15px;padding:0 4px;border-radius:8px;
+  background:var(--coral);color:#fff;font-size:9.5px;font-weight:700;
+  line-height:15px;text-align:center;
+}
 .tab::before{
   content:"";position:absolute;top:0;left:22%;right:22%;height:3px;
   border-radius:0 0 3px 3px;background:transparent;transition:background .18s ease;
@@ -793,7 +800,7 @@ input,select{font:inherit;color:inherit}
 .h1{font-family:var(--font-d);font-weight:600;font-size:23px;line-height:1.18;letter-spacing:-.02em;margin:0 0 4px}
 .h2{font-family:var(--font-d);font-weight:600;font-size:16px;line-height:1.3;letter-spacing:-.01em;margin:0}
 .lead{font-size:14px;color:var(--ink-2);margin:0 0 16px}
-.sect{margin:26px 0 11px;display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+.sect{margin:20px 0 10px;display:flex;align-items:baseline;justify-content:space-between;gap:10px}
 .sect:first-child{margin-top:4px}
 .sect__n{font-family:var(--font-d);font-size:12px;font-weight:600;color:var(--ink-3);letter-spacing:.06em}
 .muted{color:var(--ink-2)}
@@ -816,22 +823,22 @@ input,select{font:inherit;color:inherit}
 /* ---------- Cards ---------- */
 .card{
   background:var(--paper);border:1px solid var(--line);
-  border-radius:var(--r);padding:14px;margin-bottom:11px;
+  border-radius:var(--r);padding:11px 12px;margin-bottom:8px;
 }
 .card--tap{transition:transform .12s ease,border-color .14s ease}
 .card--tap:active{transform:scale(.985);border-color:var(--sea)}
 
-.poi{display:flex;gap:12px;align-items:flex-start}
+.poi{display:flex;gap:10px;align-items:flex-start}
 .poi__mark{
-  flex:0 0 auto;width:34px;height:34px;border-radius:9px;
+  flex:0 0 auto;width:32px;height:32px;border-radius:9px;
   display:grid;place-items:center;color:#fff;
 }
-.poi__mark svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.poi__mark svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .poi__main{flex:1;min-width:0}
-.poi__name{font-weight:700;font-size:15px;line-height:1.3;margin:0}
-.poi__sub{font-size:12px;color:var(--ink-3);margin-top:2px}
-.poi__desc{font-size:13.5px;color:var(--ink-2);margin-top:7px;line-height:1.5}
-.meta{display:flex;flex-wrap:wrap;gap:6px;margin-top:9px}
+.poi__name{font-weight:700;font-size:14.5px;line-height:1.3;margin:0}
+.poi__sub{font-size:11.5px;color:var(--ink-3);margin-top:1px}
+.poi__desc{font-size:13px;color:var(--ink-2);margin-top:6px;line-height:1.45}
+.meta{display:flex;flex-wrap:wrap;gap:5px;margin-top:7px}
 .tag{
   font-size:11.5px;font-weight:600;padding:3.5px 8px;border-radius:6px;
   background:var(--paper-2);color:var(--ink-2);border:1px solid var(--line);
@@ -841,10 +848,10 @@ input,select{font:inherit;color:inherit}
 .tag--free{background:#E6F3F1;border-color:#C4E2DE;color:#0F5F59}
 
 /* ---------- Buttons ---------- */
-.acts{display:flex;gap:7px;flex-wrap:wrap;margin-top:11px}
+.acts{display:flex;gap:6px;flex-wrap:wrap;margin-top:9px}
 .btn{
   display:inline-flex;align-items:center;justify-content:center;gap:6px;
-  min-height:38px;padding:0 13px;border-radius:9px;
+  min-height:44px;padding:0 12px;border-radius:9px;
   font-size:13px;font-weight:600;
   background:var(--paper-2);border:1px solid var(--line);color:var(--ink);
   transition:transform .1s ease,background .14s ease;
@@ -859,12 +866,12 @@ input,select{font:inherit;color:inherit}
 .btn[disabled]{opacity:.45;pointer-events:none}
 
 .fav{
-  flex:0 0 auto;width:34px;height:34px;border-radius:9px;
+  flex:0 0 auto;width:42px;height:42px;border-radius:10px;
   display:grid;place-items:center;
   background:var(--paper-2);border:1px solid var(--line);color:var(--ink-3);
   transition:transform .12s ease,color .14s ease,background .14s ease;
 }
-.fav svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:round}
+.fav svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:round}
 .fav:active{transform:scale(.88)}
 .fav.is-on{background:#FFF1EA;border-color:#F0C4AE;color:var(--coral)}
 .fav.is-on svg{fill:currentColor}
@@ -912,8 +919,17 @@ input,select{font:inherit;color:inherit}
 .day--land .day__date{background:#6B7A3F}
 .day--easy .day__date{background:var(--ink-2)}
 .day__t{flex:1;min-width:0}
-.day__title{font-weight:700;font-size:15.5px;line-height:1.25}
-.day__sub{font-size:12px;color:var(--ink-3);margin-top:3px}
+.day__eyebrow{
+  font-size:10px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;
+  color:var(--ink-3);margin-bottom:3px;
+}
+.day__title{font-weight:700;font-size:15px;line-height:1.25}
+.day__sub{font-size:11.5px;color:var(--ink-3);margin-top:3px}
+.day__terms{
+  margin-top:8px;padding:9px 11px;border-radius:9px;
+  background:var(--paper-2);border:1px solid var(--line);
+  font-size:12px;line-height:1.5;color:var(--ink-2);
+}
 .day__cost{flex:0 0 auto;text-align:right}
 .day__cost b{font-family:var(--font-d);font-size:14.5px;font-weight:600;display:block}
 .day__cost span{font-size:10.5px;color:var(--ink-3)}
@@ -926,8 +942,15 @@ input,select{font:inherit;color:inherit}
   color:var(--sea);padding-top:2px;font-variant-numeric:tabular-nums;
 }
 .stop__m{flex:1;min-width:0}
-.stop__n{font-weight:600;font-size:14px}
+.stop__n{
+  font-weight:600;font-size:14px;text-align:left;
+  background:none;border:0;padding:0;color:var(--ink);
+  line-height:1.3;
+}
+.stop__n::after{content:" ›";color:var(--ink-3);font-weight:700}
 .stop__x{font-size:12.5px;color:var(--ink-2);margin-top:2px}
+.stop__acts{margin-top:6px}
+.stop__acts .btn{min-height:40px;padding:0 11px;font-size:12.5px}
 .day__tip{
   margin-top:11px;padding:10px 12px;border-radius:9px;
   background:#FFF7E8;border:1px solid #EEDCBA;
@@ -982,7 +1005,8 @@ input,select{font:inherit;color:inherit}
 .bsum__c--wide .bsum__k{color:#8FB6B4}
 .bsum__v{font-family:var(--font-d);font-weight:700;font-size:23px;line-height:1.2;margin-top:4px;
   font-variant-numeric:tabular-nums;letter-spacing:-.02em}
-.bsum__c--wide .bsum__v{color:#F2E4C4;font-size:30px}
+.bsum__c--wide .bsum__v{color:#F2E4C4;font-size:38px;letter-spacing:-.035em;margin-top:6px}
+.bsum__c--wide .bsum__s b{color:#F2E4C4;font-weight:700}
 .bsum__s{font-size:11.5px;color:var(--ink-3);margin-top:3px}
 .bsum__c--wide .bsum__s{color:#A9C9C6}
 .bar{height:9px;border-radius:5px;background:var(--paper-2);overflow:hidden;margin-top:10px;
@@ -994,6 +1018,9 @@ input,select{font:inherit;color:inherit}
 .brow__l{font-weight:600;font-size:14px}
 .brow__n{font-size:11.5px;color:var(--ink-3);margin-top:2px;line-height:1.4}
 .brow__v{flex:0 0 auto;display:flex;align-items:center;gap:5px}
+.brow__r{flex:0 0 auto;display:flex;flex-direction:column;align-items:flex-end;gap:4px}
+.brow--total{border-top:2px solid var(--line);margin-top:4px;padding-top:12px}
+.brow--total .brow__sum{font-size:17px;color:var(--sea)}
 .brow__v input{
   width:92px;padding:8px 9px;border-radius:9px;border:1px solid var(--line);
   background:var(--paper-2);text-align:right;font-size:14px;font-weight:600;
@@ -1090,10 +1117,6 @@ input,select{font:inherit;color:inherit}
       <span class="brand__date" id="todayLabel">—</span>
     </div>
     <div class="topbar__actions">
-      <button class="iconbtn" id="btnFav" aria-label="Избранное">
-        <svg viewBox="0 0 24 24"><path d="M12 3.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8L3.6 9.7l5.8-.8z"/></svg>
-        <span class="badge" id="favBadge" hidden>0</span>
-      </button>
       <button class="iconbtn" id="btnContacts" aria-label="Контакты операторов">
         <svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.1 1 .3 1.9.7 2.8a2 2 0 01-.5 2.1L8.1 9.9a16 16 0 006 6l1.3-1.2a2 2 0 012.1-.5c.9.4 1.8.6 2.8.7a2 2 0 011.7 2z"/></svg>
       </button>
@@ -1123,6 +1146,11 @@ input,select{font:inherit;color:inherit}
       <div class="scroll" id="foodList"></div>
     </section>
 
+    <!-- ИЗБРАННОЕ -->
+    <section class="view" data-view="fav" id="view-fav">
+      <div class="scroll" id="favList"></div>
+    </section>
+
     <!-- БЮДЖЕТ -->
     <section class="view" data-view="budget" id="view-budget">
       <div class="scroll" id="budgetList"></div>
@@ -1146,6 +1174,11 @@ input,select{font:inherit;color:inherit}
     <button class="tab" data-tab="food">
       <svg viewBox="0 0 24 24"><path d="M6 3v7a2.5 2.5 0 005 0V3M8.5 10v11"/><path d="M17 3c-1.5 1.5-2 3.5-2 6s.7 3 2 3v9"/></svg>
       Еда
+    </button>
+    <button class="tab" data-tab="fav">
+      <svg viewBox="0 0 24 24"><path d="M12 3.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8L3.6 9.7l5.8-.8z"/></svg>
+      Избранное
+      <span class="tab__badge" id="tabFavBadge" hidden>0</span>
     </button>
     <button class="tab" data-tab="budget">
       <svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="13" rx="2.5"/><path d="M3 10h18"/><circle cx="17" cy="15" r="1.3"/></svg>
@@ -1282,6 +1315,11 @@ window.TRIP = (function () {
     { id: 'khao', cat: 'tour', name: 'Кхау Кханаб Нам', sub: 'пещера у реки',
       lat: 8.07833, lon: 98.92109, price: 'лодка от 300 ฿',
       desc: 'Два холма у реки с пещерой внутри. Лодка отправляется от Краби-Тауна, поездка занимает около часа.' },
+    { id: 'thalane', cat: 'tour', name: 'Ao Thalane', sub: 'каякинг по мангровым каналам',
+      lat: 8.14321, lon: 98.74671, price: '899 ฿/чел',
+      hours: 'полдня, забор из отеля',
+      desc: 'Мангровые каналы севернее Ао-Нанга. Гид, трансфер, вода, фрукты и страховка входят в цену. Вода спокойная — опыта не нужно.',
+      link: 'https://andamanblueseatour.com/en/tours/ao-thalane-kayak/' },
     { id: 'krabi_town', cat: 'spot', name: 'Краби-Таун', sub: 'рынки и река',
       lat: 8.05924, lon: 98.91243, price: 'еда 40–80 ฿',
       desc: 'Настоящая тайская жизнь без туристических наценок. Рынки у реки, еда заметно дешевле, чем в Ао-Нанге.' },
@@ -1325,6 +1363,8 @@ window.TRIP = (function () {
 
     { date: '2027-01-01', title: 'Четыре острова', tone: 'sea',
       cost: 3000, comfort: 'День на воде, малая группа',
+      link: 'https://krabifeelgoodtours.com/krabi-boat-trip-times-prices',
+      terms: 'Лодка 800 ฿ с человека, катер 1 200 ฿, плюс парк 200 ฿ наличными. Малые группы, без 40-местных катеров.',
       stops: [
         { poi: 'pier_aonang', time: '08:00', note: 'Отправление' },
         { poi: 'poda', time: '09:30', note: 'Песок и кораллы' },
@@ -1336,6 +1376,8 @@ window.TRIP = (function () {
 
     { date: '2027-01-02', title: 'Райлей и Тонсай', tone: 'sea',
       cost: 1800, comfort: 'Спокойный день, мало людей',
+      link: 'https://krabifeelgoodtours.com/krabi-boat-trip-times-prices',
+      terms: 'Лодка 100 ฿ в одну сторону, 10–15 минут, уходит когда наберётся около восьми человек. Закат с планктоном от 700 ฿.',
       stops: [
         { poi: 'pier_aonang', time: '09:00', note: 'Лодка 100 ฿' },
         { poi: 'railay_w', time: '09:30', note: 'Пляж, купание' },
@@ -1357,6 +1399,8 @@ window.TRIP = (function () {
 
     { date: '2027-01-04', title: 'Остров Хонг', tone: 'sea',
       cost: 3600, comfort: 'Утренний тур, малая группа',
+      link: 'https://krabifeelgoodtours.com/krabi-boat-trip-times-prices',
+      terms: '1 000 ฿ с человека плюс парк 200 ฿. Трансфер из отеля включён, отправление 07:00, возвращение около 14:00.',
       stops: [
         { poi: 'pier_aonang', time: '07:00', note: 'Отправление, трансфер из отеля' },
         { poi: 'hong', time: '08:30', note: 'Лагуна, снорклинг' },
@@ -1367,6 +1411,8 @@ window.TRIP = (function () {
 
     { date: '2027-01-05', title: 'Джунгли и источники', tone: 'land',
       cost: 3000, comfort: 'Суша, купание, храм',
+      link: 'https://krabiguides.com/ao-nang-hot-spring-emerald-pool-tiger-cave-temple-tour',
+      terms: 'Тур около 850 ฿ с человека плюс входные отдельно: Изумрудный бассейн 400 ฿, горячие источники 200 ฿, Тигровый храм 50 ฿. Дешёвые туры часто не включают эти сборы — спросите заранее.',
       stops: [
         { poi: 'emerald', time: '08:30', note: 'Изумрудный бассейн, вход 400 ฿' },
         { poi: 'hotspring', time: '11:00', note: 'Горячие источники, вход 200 ฿' },
@@ -1375,8 +1421,23 @@ window.TRIP = (function () {
       ],
       tip: 'До Изумрудного бассейна около 1,5 часа на такси. Удобнее взять машину на весь день.' },
 
-    { date: '2027-01-06', title: 'Пхи-Пхи и Майя-Бей', tone: 'sea',
+    { date: '2027-01-06', title: 'Каякинг и Краби-Таун', tone: 'land',
+      cost: 4400, comfort: 'Полдня на воде, полдня в городе',
+      link: 'https://andamanblueseatour.com/en/tours/ao-thalane-kayak/',
+      terms: 'Ao Thalane — 899 ฿ с человека за полдня: гид, трансфер из Ао-Нанга, вода, фрукты и страховка по опубликованному предложению. Возвращение около 13:00.',
+      stops: [
+        { poi: 'thalane', time: '08:00', note: 'Забор из отеля, выезд к мангровым каналам' },
+        { poi: 'thalane', time: '09:00', note: 'Каякинг, полдня' },
+        { poi: 'lresort', time: '13:00', note: 'Возвращение, обед и отдых' },
+        { poi: 'krabi_town', time: '15:30', note: 'Рынки у реки, еда 40–80 ฿' },
+        { poi: 'khao', time: '17:00', note: 'Лодка к пещере Кхау Кханаб Нам, если хватит сил' }
+      ],
+      tip: 'Каякинг — утро, город — после обеда. Такси из Ао-Нанга до Краби-Тауна около 300 ฿, songthaew дешевле — 60 ฿.' },
+
+    { date: '2027-01-07', title: 'Пхи-Пхи и Майя-Бей', tone: 'sea',
       cost: 4200, comfort: 'Долгий день на море',
+      link: 'https://krabifeelgoodtours.com/krabi-boat-trip-times-prices',
+      terms: 'Тур от 1 200 ฿ с человека плюс парк 200 ฿ наличными на причале. Ланч входит не во все тарифы — уточняйте при брони.',
       stops: [
         { poi: 'pier_aonang', time: '08:00', note: 'Отправление катером' },
         { poi: 'maya', time: '10:30', note: 'Майя-Бей, вход в парк оплачивается' },
@@ -1384,20 +1445,12 @@ window.TRIP = (function () {
         { poi: 'phiphi', time: '15:00', note: 'Пхи-Пхи-Дон, свободное время' },
         { poi: 'lresort', time: '18:00', note: 'Возвращение' }
       ],
-      tip: 'Тур от 1 200 ฿ + парк. Самый насыщенный морской день — берите с собой воду и головные уборы.' },
-
-    { date: '2027-01-07', title: 'Краби-Таун', tone: 'land',
-      cost: 1200, comfort: 'Медленный городской день',
-      stops: [
-        { poi: 'krabi_town', time: '10:00', note: 'Рынки у реки, еда 40–80 ฿' },
-        { poi: 'khao', time: '13:00', note: 'Лодка к пещере Кхау Кханаб Нам' },
-        { poi: 'krabi_town', time: '16:00', note: 'Кофе, прогулка' },
-        { poi: 'lresort', time: '18:00', note: 'Возвращение' }
-      ],
-      tip: 'Дешёвые рынки и настоящая тайская еда. Такси из Ао-Нанга около 300 ฿.' },
+      tip: 'Самый насыщенный морской день — берите с собой воду и головные уборы. Катер сильнее качает на обратном пути.' },,
 
     { date: '2027-01-08', title: 'Джеймс Бонд и Пханг-Нга', tone: 'sea',
       cost: 5100, comfort: 'Дальняя поездка, много впечатлений',
+      link: 'https://krabifeelgoodtours.com/krabi-boat-trip-times-prices',
+      terms: 'Лодка 1 400 ฿, катер 2 500 ฿, плюс парк 300 ฿. Каноэ в пещерах и обед в деревне на сваях входят в программу. Длительность 7–9 часов.',
       stops: [
         { poi: 'pier_aonang', time: '07:30', note: 'Отправление' },
         { poi: 'james_bond', time: '10:00', note: 'Скала-пистолет, каноэ в пещерах' },
@@ -1475,17 +1528,27 @@ window.TRIP = (function () {
       note: 'Скорая — 1669. Полиция — 191. Туристическая полиция — 1155. Работает круглосуточно, звонок бесплатный.' }
   ];
 
-  /* Бюджет на троих, остаток поездки: 30.12 – 09.01, 11 дней. */
+  /* Бюджет на троих, остаток поездки: 30.12 – 09.01, 11 дней.
+     Ориентир 120 000–126 000 ฿. Проживание и авиабилеты не входят. */
   const BUDGET = {
     days: 11,
     people: 3,
     rate: null, // курс бата к рублю, заполняется вручную
     items: [
-      { id: 'food', label: 'Еда на троих', perDay: 1950, note: '650 ฿ на человека в день: рынок, лапша, ресторан' },
-      { id: 'tours', label: 'Экскурсии и входные', perDay: null, fixed: 21300, note: 'Сумма по маршрутам: лодки, парки, трансферы' },
-      { id: 'transport', label: 'Местный транспорт', perDay: 280, note: 'Такси, лодки до Райлея, songthaew' },
-      { id: 'nye', label: 'Новый год', perDay: null, fixed: 3000, note: 'Публичный каунтдаун — бесплатно; вечеринка Bamboo — 8 997 ฿ на троих' },
-      { id: 'misc', label: 'Прочее и непредвиденное', perDay: 365, note: 'Вода, сувениры, аренда, мелочи' }
+      { id: 'tours', label: 'Экскурсии и активности', fixed: 35000,
+        note: 'По маршрутам рассчитано около 24 300 ฿. Остаток — запас на катер вместо лодки, закатные туры и перенос из-за волны.' },
+      { id: 'food', label: 'Еда и рестораны', perDay: 3000,
+        note: '1 000 ฿ на человека в день × 3 человека × 11 дней = 33 000 ฿.' },
+      { id: 'transport', label: 'Местный транспорт', fixed: 8000,
+        note: 'Такси, лодки до Райлея, songthaew до Краби-Тауна, трансфер в аэропорт.' },
+      { id: 'spa', label: 'Спа и массаж', fixed: 12000,
+        note: 'Ориентир 300–600 ฿ за час. Оставьте один-два спокойных дня.' },
+      { id: 'nye', label: 'Новый год', fixed: 8000,
+        note: 'Публичный каунтдаун бесплатный. Ужин в Bamboo Beach Club — 9 297 ฿ на троих отдельно.' },
+      { id: 'shopping', label: 'Покупки и чаевые', fixed: 10000,
+        note: 'Сувениры, рынки, чаевые гидам и водителям.' },
+      { id: 'reserve', label: 'Резерв', fixed: 20000,
+        note: 'Волна, перенос тура, апгрейд номера, непредвиденное.' }
     ]
   };
 
@@ -1875,18 +1938,39 @@ function openContacts() {
   `);
 }
 
-function openFav() {
-  const list = D.POIS.filter(p => state.fav.has(p.id));
-  openSheet(`
-    <div class="sect" style="margin-top:6px"><span class="h2">Избранное</span>
-      <span class="sect__n">${list.length}</span></div>
-    ${list.length ? list.map(p => poiCard(p)).join('') : `
+function renderFav() {
+  const el = $('#favList');
+  const pois = D.POIS.filter(p => state.fav.has(p.id));
+  const days = D.ROUTES.filter(r => state.fav.has('day:' + r.date));
+  const total = pois.length + days.length;
+
+  el.innerHTML = `
+    <div class="sect"><span class="h1">Избранное</span>
+      <span class="sect__n">${total} ${plural(total, 'МЕСТО', 'МЕСТА', 'МЕСТ')}</span></div>
+    <p class="lead">Всё, что отмечено звёздой: дни поездки и отдельные места.</p>
+
+    ${days.length ? `<div class="sect"><span class="h2">Маршруты</span></div>` +
+      days.map(r => dayCard(r, D.ROUTES.indexOf(r))).join('') : ''}
+
+    ${pois.length ? `<div class="sect"><span class="h2">Места</span></div>` +
+      pois.map(p => poiCard(p)).join('') : ''}
+
+    ${total === 0 ? `
       <div class="empty">
         ${svg(ICON.star)}
-        <p>Пока пусто. Нажимай звезду у любого места, маршрута или блюда — оно появится здесь.</p>
+        <p>Пока пусто. Нажимай звезду у любого дня или места — оно появится здесь.</p>
         <button class="btn btn--sea" data-go="routes">Открыть маршруты</button>
-      </div>`}
-  `);
+      </div>` : ''}
+
+    <p class="hint">Список хранится в этом браузере и не пропадёт, если закрыть вкладку.</p>
+  `;
+}
+
+/* На какой вы отеле в этот день */
+function hotelFor(date) {
+  if (date < '2027-01-03') return 'Tipa Resort';
+  if (date > '2027-01-03') return 'The L Resort';
+  return 'Переезд';
 }
 
 /* ================================================================
@@ -1916,6 +2000,7 @@ function dayCard(r, i) {
       <div class="day__date"><b>${String(d.getDate()).padStart(2, '0')}</b>
         <i>${MON_SHORT[d.getMonth()]}</i></div>
       <div class="day__t">
+        <div class="day__eyebrow">День ${i + 2} · ${esc(hotelFor(r.date))}</div>
         <div class="day__title">${esc(r.title)}</div>
         <div class="day__sub">${DAYS_SHORT[d.getDay()]} · ${esc(r.comfort)}</div>
       </div>
@@ -1930,16 +2015,20 @@ function dayCard(r, i) {
         return `<div class="stop">
           <div class="stop__time">${esc(s.time)}</div>
           <div class="stop__m">
-            <div class="stop__n">${esc(p.name)}</div>
+            <button class="stop__n" data-poi="${esc(p.id)}">${esc(p.name)}</button>
             <div class="stop__x">${esc(s.note)}</div>
-            <div class="acts" style="margin-top:7px">
-              <button class="btn" data-route="${esc(p.id)}">${svg(ICON.nav)}Маршрут</button>
-              <button class="btn" data-poi="${esc(p.id)}">Открыть</button>
+            <div class="acts stop__acts">
+              <button class="btn btn--sea" data-route="${esc(p.id)}">${svg(ICON.nav)}Маршрут</button>
               ${favBtn(p.id)}
             </div>
           </div>
         </div>`;
       }).join('')}
+      ${r.link ? `
+        <a class="btn btn--sea btn--wide" href="${esc(r.link)}" target="_blank" rel="noopener"
+           style="margin-top:12px">${svg(ICON.book)}Забронировать тур</a>
+        ${r.terms ? `<div class="day__terms">${esc(r.terms)}</div>` : ''}
+      ` : ''}
       <div class="day__tip"><b>Совет</b>${esc(r.tip)}</div>
       <div class="acts">
         <button class="btn ${isNYE ? 'btn--gold' : 'btn--sea'} btn--wide" data-daymap="${esc(r.date)}">
@@ -2158,16 +2247,21 @@ function renderBudget() {
   const rate = state.rate;
 
   el.innerHTML = `
-    <div class="sect"><span class="h1">Бюджет на троих</span></div>
-    <p class="lead">Остаток поездки: ${t.days} ${plural(t.days,'день','дня','дней')}, 3 человека.
-      Проживание уже оплачено и сюда не входит.</p>
+    <div class="sect"><span class="h1">Бюджет на троих</span>
+      <button class="btn" data-resetbudget>Сбросить к плану</button></div>
+    <p class="lead">Остаток поездки: ${t.days} ${plural(t.days, 'день', 'дня', 'дней')}, 3 человека.
+      Проживание и авиабилеты уже оплачены и сюда не входят.</p>
 
     <div class="bsum">
       <div class="bsum__c bsum__c--wide">
         <div class="bsum__k">Всего на поездку</div>
         <div class="bsum__v">${THB(t.total)}</div>
-        <div class="bsum__s">${rate ? RU(t.total * rate) + ' · курс ' + rate + ' ฿/₽' : 'Добавь курс ниже, чтобы увидеть рубли'}</div>
-        <div class="bar"><i id="spendBar" style="width:${Math.min(100, spent / t.total * 100 || 0)}%"></i></div>
+        <div class="bsum__s">${rate
+          ? RU(t.total * rate) + ' при курсе ' + rate + ' ฿/₽'
+          : 'Добавь курс ниже — появятся рубли'}</div>
+        <div class="bsum__s" style="margin-top:9px">
+          Потрачено <b>${THB(spent)}</b> · осталось <b>${THB(Math.max(0, t.total - spent))}</b></div>
+        <div class="bar"><i id="spendBar" style="width:${Math.min(100, (spent / t.total * 100) || 0)}%"></i></div>
       </div>
       <div class="bsum__c">
         <div class="bsum__k">На человека</div>
@@ -2207,22 +2301,27 @@ function renderBudget() {
       ${t.items.map(it => {
         const sum = it.fixed != null ? it.fixed : (it.perDay || 0) * t.days;
         const isFixed = it.fixed != null;
-        return `<div class="brow${it.id === 'food' ? '' : ''}">
+        return `<div class="brow">
           <div class="brow__m">
             <div class="brow__l">${esc(it.label)}</div>
             <div class="brow__n">${esc(it.note)}</div>
           </div>
-          <div class="brow__v">
-            <input type="number" inputmode="numeric" data-budget="${esc(it.id)}"
-              value="${isFixed ? it.fixed : it.perDay}" min="0" step="${isFixed ? 500 : 50}"
-              aria-label="${esc(it.label)}">
-            <span class="brow__u">${isFixed ? '฿' : '฿/д'}</span>
+          <div class="brow__r">
+            <div class="brow__v">
+              <input type="number" inputmode="numeric" data-budget="${esc(it.id)}"
+                value="${isFixed ? it.fixed : it.perDay}" min="0" step="${isFixed ? 500 : 50}"
+                aria-label="${esc(it.label)}">
+              <span class="brow__u">${isFixed ? '฿' : '฿/д'}</span>
+            </div>
+            <span class="brow__sum">${THB(sum)}</span>
           </div>
-        </div>
-        <div style="text-align:right;margin:-4px 0 8px">
-          <span class="brow__sum">${THB(sum)}</span>
         </div>`;
       }).join('')}
+      <div class="brow brow--total">
+        <div class="brow__m"><div class="brow__l">Итого</div>
+          <div class="brow__n">Сумма всех категорий</div></div>
+        <div class="brow__r"><span class="brow__sum">${THB(t.total)}</span></div>
+      </div>
     </div>
 
     <div class="sect"><span class="h2">Курс валюты</span></div>
@@ -2275,6 +2374,7 @@ function switchTab(name) {
   } else if (name === 'routes') renderRoutes();
   else if (name === 'nye') renderNYE();
   else if (name === 'food') renderFood();
+  else if (name === 'fav') renderFav();
   else if (name === 'budget') renderBudget();
 }
 
@@ -2290,7 +2390,6 @@ document.addEventListener('click', e => {
   const go = t.closest('[data-go]');
   if (go) { closeSheet(); switchTab(go.dataset.go); return; }
 
-  if (t.closest('#btnFav')) { openFav(); return; }
   if (t.closest('#btnContacts') || t.closest('[data-contacts]')) { openContacts(); return; }
   if (t.closest('#sheetClose') || t.closest('#scrim')) { closeSheet(); return; }
 
@@ -2360,6 +2459,17 @@ document.addEventListener('click', e => {
     return;
   }
 
+  if (t.closest('[data-resetbudget]')) {
+    state.budget = JSON.parse(JSON.stringify(D.BUDGET));
+    state.rate = null;
+    LS.set('budget', state.budget);
+    LS.set('rate', null);
+    LS.set('spent', 0);
+    renderBudget();
+    toast('Бюджет сброшен к плану');
+    return;
+  }
+
   const poi = t.closest('[data-poi]');
   if (poi) { openPoi(poi.dataset.poi); return; }
 });
@@ -2411,10 +2521,10 @@ document.addEventListener('input', e => {
 ================================================================ */
 function updateFavBadge() {
   const n = state.fav.size;
-  const b = $('#favBadge');
+  const b = $('#tabFavBadge');
+  if (!b) return;
   b.hidden = n === 0;
   b.textContent = n;
-  $('#btnFav').classList.toggle('is-on', n > 0);
 }
 
 function updateHeader() {
@@ -2434,8 +2544,14 @@ function tickNY() {
 }
 
 function boot() {
-  // Стартовый бюджет — из данных, если пользователь ещё не правил
-  if (!state.budget) { state.budget = JSON.parse(JSON.stringify(D.BUDGET)); LS.set('budget', state.budget); }
+  // Бюджет: если в хранилище схема другая (старые 5 категорий) — возвращаем к плану
+  const ids = D.BUDGET.items.map(x => x.id).join(',');
+  const saved = state.budget;
+  const savedIds = saved && Array.isArray(saved.items) ? saved.items.map(x => x.id).join(',') : '';
+  if (!saved || savedIds !== ids) {
+    state.budget = JSON.parse(JSON.stringify(D.BUDGET));
+    LS.set('budget', state.budget);
+  }
   updateHeader();
   updateFavBadge();
   initMap();
